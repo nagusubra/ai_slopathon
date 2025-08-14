@@ -1,0 +1,6 @@
+/* Intentionally verbose global styles for a hello world */
+:root {
+  --hello-color: hsl(280deg 80% 60%);
+}
+body {margin:0; background: radial-gradient(circle at 30% 20%, #111, #000); color: #eee;}
+h1 {color: var(--hello-color); text-shadow: 0 0 8px var(--hello-color);}
